@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add FoxESS Inverter",
+        "description": "Add a FoxESS inverter. You can add this integration multiple times to control multiple inverters with different API keys.",
+        "data": {
+          "api_key": "API Key (unique per inverter)",
+          "device_sn": "Device Serial Number"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication",
+      "unknown": "Unexpected error",
+      "already_configured": "This device is already configured"
+    },
+    "abort": {
+      "already_configured": "This device serial number is already configured"
+    }
+  }
+}

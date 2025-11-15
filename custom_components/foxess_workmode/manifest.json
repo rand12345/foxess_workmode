@@ -1,0 +1,12 @@
+{
+  "domain": "foxess_workmode",
+  "name": "FoxESS Workmode Switcher",
+  "codeowners": ["@rand12345"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/rand12345/foxess_workmode",
+  "issue_tracker": "https://github.com/rand12345/foxess_workmode/issues",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "1.0.0"
+}

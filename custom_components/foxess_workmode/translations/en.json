@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "FoxESS Workmode Switcher",
+        "description": "Enter your FoxESS API credentials",
+        "data": {
+          "api_key": "API Key",
+          "device_sn": "Device Serial Number"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication",
+      "unknown": "Unexpected error"
+    }
+  }
+}
